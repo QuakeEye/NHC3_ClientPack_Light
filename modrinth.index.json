@@ -1,0 +1,403 @@
+{
+  "game": "minecraft",
+  "formatVersion": 1,
+  "versionId": "1.21.11",
+  "name": "NHC3_ClientPack_Light",
+  "summary": "LIGHT version of modpack (NOT the full modpack, but all that should be used for the minimal server experience)",
+  "files": [
+    {
+      "path": "mods/locator-heads-1.6.3.jar",
+      "hashes": {
+        "sha512": "8d6b5684972235c390b3a581b1d9bdaf4f466549e9b51ae17818d2c7372196d9fe1f47de0a413274d8d6eb80f645326c92b25bcf219d7d92c4db200f6cde1596",
+        "sha1": "cb41b39e12bd802f5d8a57dc2a88846276bffb50"
+      },
+      "env": {
+        "server": "required",
+        "client": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/L4pt5egz/versions/vk8J5uRa/locator-heads-1.6.3.jar"
+      ],
+      "fileSize": 32394
+    },
+    {
+      "path": "mods/chatsigninghider-fabric-1.21.11-1.0.5.jar",
+      "hashes": {
+        "sha512": "fede74dfc5549479cb944d144f2f8d26699d32d348b4a6320996adbca78d30b3911c9fedec028f81d2497a89badecc80dbec64f26dc50c92bafba577e3ff8dc0",
+        "sha1": "bace89118a1e033f9e0b32e4ada8cd38a67c4922"
+      },
+      "env": {
+        "server": "required",
+        "client": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/6KrNtW32/versions/MpRmljFg/chatsigninghider-fabric-1.21.11-1.0.5.jar"
+      ],
+      "fileSize": 4884
+    },
+    {
+      "path": "mods/resourcepackchecker-fabric-1.21.11-1.2.2.jar",
+      "hashes": {
+        "sha512": "a2d764e950de80aca1e646254879ab4c577e5aa47106368e9309a2f513135b547cc8c989c29a4ce9ef7ba9dce01fb29c46ccb9a14509032c721196ca7552f0be",
+        "sha1": "1a839c0b47a7feb9e61c336f6dc1fbbc1f9432a1"
+      },
+      "env": {
+        "server": "required",
+        "client": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/fCpuZIcM/versions/GNRQpK2e/resourcepackchecker-fabric-1.21.11-1.2.2.jar"
+      ],
+      "fileSize": 253579
+    },
+    {
+      "path": "mods/placeholder-api-2.8.1+1.21.10.jar",
+      "hashes": {
+        "sha1": "4950367323147265b272ad2156bf1a343db3f64c",
+        "sha512": "92606640457931698f272e4e8866b5357767360e78a3eed8b3bd490e8a17bfeaefdc0bd444ac8ba4f51b7f9f1eb7f22337e034b409939db3601269d4b53ad22c"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/eXts2L7r/versions/T5pDJV1K/placeholder-api-2.8.1%2B1.21.10.jar"
+      ],
+      "fileSize": 267926
+    },
+    {
+      "path": "mods/bundles-beyond-1.6.0+1.21.11+fabric.jar",
+      "hashes": {
+        "sha1": "86038c9772a01842c8ffc81de74f2b37764a49b1",
+        "sha512": "de15dd4db27b9ead2d11c2a1e82867450dd1b830bca7f4ed6d213d0474c3a95e8800b7546578e0f2a6befe3032efe687006937c371a9f4580c43c2705a942eae"
+      },
+      "env": {
+        "server": "required",
+        "client": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/VhUy58Cq/versions/2bcn7gXU/bundles-beyond-1.6.0%2B1.21.11%2Bfabric.jar"
+      ],
+      "fileSize": 207213
+    },
+    {
+      "path": "mods/freecam-fabric-1.3.6+mc1.21.11.jar",
+      "hashes": {
+        "sha512": "150d54dac8c8be01051799d62de25e76359a424ba2a1da4905024f9585a7af17b186d74b07bd0c3bdd12c12cd5c76cf251f2d5361d041eec3be5ba9b972eb5ca",
+        "sha1": "fa808166a5a266048a29cb235dd78fc24342e631"
+      },
+      "env": {
+        "server": "required",
+        "client": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/XeEZ3fK2/versions/34bZL2kK/freecam-fabric-1.3.6%2Bmc1.21.11.jar"
+      ],
+      "fileSize": 1146167
+    },
+    {
+      "path": "mods/voicechat-fabric-1.21.11-2.6.11.jar",
+      "hashes": {
+        "sha512": "2ddab762110037616ef55403f97dfb4fa6df7c37bc12554a6f4d4bb40cebe102ff671c4876bb3cb0f98ad2542f414b079a6e48aa20656c9a13c4bfbdf908b534",
+        "sha1": "649080efc42624b06edd3896956605039eabeab2"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/9eGKb6K1/versions/1OVXKX2W/voicechat-fabric-1.21.11-2.6.11.jar"
+      ],
+      "fileSize": 5564453
+    },
+    {
+      "path": "mods/fabric-language-kotlin-1.13.8+kotlin.2.3.0.jar",
+      "hashes": {
+        "sha1": "05fe02fe61232c4ddea4059e8103281424d5a2bd",
+        "sha512": "90bf59f810ea62363bdd7b2ce85a6268b7db67d6d4ce5ae6555204bc7eff0446a6e17d60ef51ad41bf85e92ca430043a8f7c21157cbaee9279733304605cc4d0"
+      },
+      "env": {
+        "server": "required",
+        "client": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/Ha28R6CL/versions/N6D3uiZF/fabric-language-kotlin-1.13.8%2Bkotlin.2.3.0.jar"
+      ],
+      "fileSize": 7618852
+    },
+    {
+      "path": "mods/modmenu-17.0.0-beta.2.jar",
+      "hashes": {
+        "sha1": "632c7565ba0fbc033aa4574e1ae6919f277fe03b",
+        "sha512": "27cc0fd2c9426e8eba70f96b9d31e6dd756819cc44338b8948167e93fb6e22416d10d2e8c63f7c689c2aca2c27bdb6864d974b92e3f79b3027d23eee1bfbdb2e"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/mOgUt4GM/versions/JWQVh32x/modmenu-17.0.0-beta.2.jar"
+      ],
+      "fileSize": 1115052
+    },
+    {
+      "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.11-fabric.jar",
+      "hashes": {
+        "sha512": "392db7d471030cca27483ecf58c626a14cd73d71a18afe6d4173c6b030948b8a925b36e708d4cc2c897dfa3f20a7f23b999fc18aa6d36c156da29037601153ac",
+        "sha1": "f99cda70903f16dd6927a276150b2762b4d5ab66"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/1eAoo2KR/versions/pHWDw3Vc/yet_another_config_lib_v3-3.8.2%2B1.21.11-fabric.jar"
+      ],
+      "fileSize": 1126948
+    },
+    {
+      "path": "mods/sodium-fabric-0.8.2+mc1.21.11.jar",
+      "hashes": {
+        "sha1": "eaae2b226d76079e56ae6f5d4f5dc96214bd49d3",
+        "sha512": "0ab706031f954e4acfc0897536dcd182aaced35b912ee05f00a4c79609064c22d4249d7c1399b3359af974b258520664bbeb079d46f2e167f9f4d12ed86aeb37"
+      },
+      "env": {
+        "server": "required",
+        "client": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/AANobbMI/versions/59wygFUQ/sodium-fabric-0.8.2%2Bmc1.21.11.jar"
+      ],
+      "fileSize": 1876396
+    },
+    {
+      "path": "mods/fabric-api-0.141.1+1.21.11.jar",
+      "hashes": {
+        "sha1": "7f51d854b55c8b29fb4dc0d666e550015c742b69",
+        "sha512": "185b45dcbe22923039dfc998c90d6c7196610cf442c284ba3fbc7ee26116b8a20367bf931024fba66bba07bc4378fcbb8b9142c1b1c14ba4200d50a5aba0332f"
+      },
+      "env": {
+        "server": "required",
+        "client": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/P7dR8mSH/versions/DdVHbeR1/fabric-api-0.141.1%2B1.21.11.jar"
+      ],
+      "fileSize": 2412038
+    },
+    {
+      "path": "mods/Zoomify-2.14.6+1.21.11.jar",
+      "hashes": {
+        "sha512": "3a164fe4af7521ea8a6653d3e004e2d1ccc77c29afbf38b52a85a58eb6ddf6b1d2c6f896a0eeb08c32488819f4834b2d3818ebc61a5e8b40a4b09ffd779ff80f",
+        "sha1": "38ff2623e3697e766f170e0d2e496347dd6bf1f9"
+      },
+      "env": {
+        "server": "required",
+        "client": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/w7ThoJFB/versions/6T6WQ6NZ/Zoomify-2.14.6%2B1.21.11.jar"
+      ],
+      "fileSize": 1870555
+    },
+    {
+      "path": "mods/iris-fabric-1.10.4+mc1.21.11.jar",
+      "hashes": {
+        "sha1": "5b9a93e688af07555b6ded6ed95366a4197f74bb",
+        "sha512": "e555eb98aa0306d8a6337d4eb9402f7c994906c341bc5f1f0f9929a164bfd88266c714a4446635c961d17228691d0f7b15d8d74917ed5cec5f4fc6feb9d32005"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/YL57xq9U/versions/Q4YiZeCX/iris-fabric-1.10.4%2Bmc1.21.11.jar"
+      ],
+      "fileSize": 2795436
+    },
+    {
+      "path": "mods/lithium-fabric-0.21.2+mc1.21.11.jar",
+      "hashes": {
+        "sha512": "94625510013e0daaf1c2e2b6d8a463c932ff6220f91ba5b0cd5f868658215f046d94d07b3465660f576c4dc27a5aa183dfbdc1c9303f11894b5b25a1dc6c3bb6",
+        "sha1": "c1f8f61d4b2fac28ab083a927c6b1338598255ed"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/gvQqBUqZ/versions/gl30uZvp/lithium-fabric-0.21.2%2Bmc1.21.11.jar"
+      ],
+      "fileSize": 858481
+    },
+    {
+      "path": "mods/shulkerboxtooltip-fabric-5.2.14+1.21.11.jar",
+      "hashes": {
+        "sha1": "587554a09b1e889b9f007639007e556010e04284",
+        "sha512": "55490c21c98a6c5bd704674a7435a7df2853e9e7ab8872b2a62264444110ad11eac23133e0c1e36ff484531bf849d5fa4a71eb0bf32a9b9c4f3afe33779d1c71"
+      },
+      "env": {
+        "server": "required",
+        "client": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/2M01OLQq/versions/8Z4OG11C/shulkerboxtooltip-fabric-5.2.14%2B1.21.11.jar"
+      ],
+      "fileSize": 387861
+    },
+    {
+      "path": "mods/malilib-fabric-1.21.11-0.27.3.jar",
+      "hashes": {
+        "sha1": "bc6b44c09afc2a90b02366bd009e05110018cebe",
+        "sha512": "129b03f3a0fd2c3a5074d47934e80b9d0f88bff16f8a88b8e542502834695332d4a3773c33e45ed10e2d381902828e19f0060b36ce043d6eb15dcb69d3bf1ca4"
+      },
+      "env": {
+        "server": "required",
+        "client": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/GcWjdA9I/versions/oVx90M7U/malilib-fabric-1.21.11-0.27.3.jar"
+      ],
+      "fileSize": 1667389
+    },
+    {
+      "path": "mods/raised-fabric-1.21.11-5.1.2.jar",
+      "hashes": {
+        "sha512": "77e696f667896dc1036cb4e42ef7201035e809de3c4e27ae0eee4d57143065ccd99962019563bff97915f4f5a9373b5c8c025ba554b4ea65ec32c6f7f8cf5241",
+        "sha1": "2fa2e9fbb401120e0ffd03a4e2ceccd34cc19f17"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/nCQRBEiR/versions/lgLBYQO3/raised-fabric-1.21.11-5.1.2.jar"
+      ],
+      "fileSize": 85205
+    },
+    {
+      "path": "mods/Scribble-2.0.0-beta1+mc1.21.11-fabric.jar",
+      "hashes": {
+        "sha512": "db982826b5251275834742ce1e86bb0f804bc7fc330e463655762cef54f636f290bb6cf0e9d971fcdb2a968c7f55fb4c8d72fdbcc4c78ffe649719b987bcded5",
+        "sha1": "dd70892b76a5cc1cf709fa50372ef7c71941ae1f"
+      },
+      "env": {
+        "server": "required",
+        "client": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/yXAvIk0x/versions/UOTYcNE1/Scribble-2.0.0-beta1%2Bmc1.21.11-fabric.jar"
+      ],
+      "fileSize": 270700
+    },
+    {
+      "path": "mods/cloth-config-21.11.153-fabric.jar",
+      "hashes": {
+        "sha1": "4c224606a963bce223db5b27edb4959ecf40d4ee",
+        "sha512": "8f455489d4b71069e998568cf4e1450116f4360a4eb481cd89117f629c6883164886cf63ca08ac4fc929dd13d1112152755a6216d4a1498ee6406ef102093e51"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/9s6osm5g/versions/xuX40TN5/cloth-config-21.11.153-fabric.jar"
+      ],
+      "fileSize": 1148427
+    },
+    {
+      "path": "mods/libjf-3.19.8.jar",
+      "hashes": {
+        "sha1": "fe62a7de2367b85e125399c8d16197a566453a4a",
+        "sha512": "62b61370cd0bab5388aaf2c4386ca97b896b7b2024a69b02794cfb186c3b31bdc62e5d4989ab0d71b2d4ea7877a4b1985c4f8d376e453a14ec110ac92588c128"
+      },
+      "env": {
+        "server": "required",
+        "client": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/WKwQAwke/versions/yJFNooXC/libjf-3.19.8.jar"
+      ],
+      "fileSize": 1548150
+    },
+    {
+      "path": "mods/respackopts-4.14.1.jar",
+      "hashes": {
+        "sha1": "40e5e8c7b0e8a7f09dd660503e281103f7f0bcfc",
+        "sha512": "f07740439435e923fc3084feb5561315ed321a5b2afa6230b683a6edbd1383e0e2465d8ae092367ddf1268ff48d909678e5cd75298b0ba133b5578082519465a"
+      },
+      "env": {
+        "server": "required",
+        "client": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/TiF5QWZY/versions/pkdr7cMc/respackopts-4.14.1.jar"
+      ],
+      "fileSize": 562880
+    },
+    {
+      "path": "mods/peek-fabric-1.21.11-1.4.9.jar",
+      "hashes": {
+        "sha512": "c62fbb5af2a5146fbe8cbf111cd31fa02bbf97f2334597f190694286371174f15fa571d81e33d9372cf4ec0062bae3543722c111f3e4f1edadfc672cf412c82a",
+        "sha1": "090fc3caaf9cc3c7124c3a68c157fc566e5db5b0"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/TnOXNf5e/versions/dWLOrrLE/peek-fabric-1.21.11-1.4.9.jar"
+      ],
+      "fileSize": 511401
+    },
+    {
+      "path": "mods/audioplayer-fabric-2.1.0+1.21.11.jar",
+      "hashes": {
+        "sha1": "ede0a671b05e238570c6d2c8fc462aa0876403e5",
+        "sha512": "81a1c432e51812e5ff7a2f3ea8030191d1f53ae4a3d42ab647358f52327e890c6d22b779c1ec02c5e92a3e438851d26aa6709dbb44af2d05fdd7c7d34e2f1dd4"
+      },
+      "env": {
+        "server": "required",
+        "client": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/SRlzjEBS/versions/cxRGd2KF/audioplayer-fabric-2.1.0%2B1.21.11.jar"
+      ],
+      "fileSize": 855395
+    },
+    {
+      "path": "mods/minihud-fabric-1.21.11-0.38.2.jar",
+      "hashes": {
+        "sha1": "012d325adc5b9261efdda728c3991527ec3db0a0",
+        "sha512": "d17e660f18300ad7b7f1713058396569969562eb1ca7257e91c044dddb889bb5db108afda04062dfb369cd260534abe7c01f0011b6a91676a72593b0e754b7f6"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/UMxybHE8/versions/9AEkCyqe/minihud-fabric-1.21.11-0.38.2.jar"
+      ],
+      "fileSize": 899376
+    },
+    {
+      "path": "mods/ArmorPoser-fabric-1.21.11-13.0.1.jar",
+      "hashes": {
+        "sha512": "3108a3a873916bf44f843be23baa330dce36ab7a2324defc80414bfc0d7b8d6e4cfe5404d972606343808610ca46db81955474b5ab13acaf4d3c582095dc4cbe",
+        "sha1": "ec89a46299eb87c3284bf9869f93789f71282dde"
+      },
+      "env": {
+        "server": "required",
+        "client": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/PFwYNrHb/versions/TbRiWhUJ/ArmorPoser-fabric-1.21.11-13.0.1.jar"
+      ],
+      "fileSize": 152674
+    }
+  ],
+  "dependencies": {
+    "fabric-loader": "0.18.4",
+    "minecraft": "1.21.11"
+  }
+}
